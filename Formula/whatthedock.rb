@@ -4,28 +4,28 @@
 class Whatthedock < Formula
   desc "Keyboard-driven terminal UI for Docker, Podman and Compose"
   homepage "https://github.com/allisonhere/whatthedock"
-  version "0.1.41"
+  version "0.1.44"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/allisonhere/whatthedock/releases/download/v#{version}/whatthedock-v#{version}-darwin-amd64"
-      sha256 "49b434620070294842a9878e930e59111a145af304bfb1046a4b1323dbf84898"
+      sha256 "9fd07f1966953420715088c6d36be30292bb6aef9bb3102981387635da005803"
     end
     on_arm do
       url "https://github.com/allisonhere/whatthedock/releases/download/v#{version}/whatthedock-v#{version}-darwin-arm64"
-      sha256 "71852fb9ab066ae621c256b448d6d205dd53ae7847ca7a3174872cbb99b8bd85"
+      sha256 "214cfac527f6b0e5113b6b3ca1e664b45b1a648b14dba70fc92f97428091ba61"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/allisonhere/whatthedock/releases/download/v#{version}/whatthedock-v#{version}-linux-amd64"
-      sha256 "45fcf300b4163f78c0b60fd4cf1fe76d251f5af5e07b2ef4130a5a14fe186968"
+      sha256 "88c29bf6b74be5ad082d097d8b49276a75353328ad81e0e89c35ddba1f3d50a9"
     end
     on_arm do
       url "https://github.com/allisonhere/whatthedock/releases/download/v#{version}/whatthedock-v#{version}-linux-arm64"
-      sha256 "14dd8bb495bd44f9702c82fd3f57061bf87a6e4f6dd74c929205d4eddef9deb6"
+      sha256 "9fd0860e18d1a4f09149dd344ea6bf17a21762e2a03cdd866c1f8d9f912422c5"
     end
   end
 
